@@ -1,0 +1,6 @@
+load("@odrazel_toolchain_gcc//toolchain:rules.bzl", "gcc_compile")
+
+gcc_compile(
+	name="hello",
+	src="hello.c"
+)

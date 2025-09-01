@@ -1,0 +1,12 @@
+module(name="module_sample")
+
+bazel_dep(name="odrazel_toolchain_gcc", version="0.1.0")
+
+# uncomment for dev mode
+#local_path_override(
+#  module_name = "odrazel_toolchain_gcc",
+#  path = "../toolchain_gcc"
+#)
+
+register_toolchains("@odrazel_toolchain_gcc//toolchain:odrazel_toolchain_gcc")
+
